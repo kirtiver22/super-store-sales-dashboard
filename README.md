@@ -1,5 +1,6 @@
 # 🛒 Super Store Sales Dashboard (Excel Project)
-
+![Excel](https://img.shields.io/badge/Microsoft_Excel-Sheets-green?logo=microsoftexcel)
+![Power BI](https://img.shields.io/badge/Power_BI-Analysis-yellow?logo=powerbi)
 ## 📌 Project Overview
 
 This project presents an **interactive Super Store Sales Dashboard** built using **Microsoft Excel**. It provides key insights into sales performance, customer behavior, and regional trends using visually appealing charts and KPIs.
